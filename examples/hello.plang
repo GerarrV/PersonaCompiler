@@ -1,0 +1,20 @@
+// Ejemplo básico PersonaLang
+persona x = 3;
+persona y = 4;
+
+arcana suma(a, b) {
+  adachi(a + b);
+}
+
+TV (x < y) {
+  persona z = suma(x, y);
+  z; // imprime 7
+} shadow {
+  0; // imprime 0 si no se cumple
+}
+
+junes (x < 6) {
+  x = x + 1;
+}
+
+"Gracias por visitar Junes"; // imprime texto
